@@ -1,6 +1,7 @@
 # Multithreaded Chat Application
 
 Harry Draper-Barr CID: 02441168
+
 Shreyash Singh CID: 02582468
 
 ---
@@ -148,7 +149,7 @@ Any request from a client that has not connected, or with an unknown type or no 
 
 ### Synchronization Requirements
 
-**Reader-writer lock using semaphores (Lecture 8).** The client list and the min-heap are protected by the reader-writer lock from Lecture 8, built from two semaphores:
+**The brief allows the pthread reader-writer lock or building our own; we built ours from semaphores following lecture 8.** The client list and the min-heap are protected by the reader-writer lock from two semaphores:
 
 ```c
 sem_t w_lock, lock;
